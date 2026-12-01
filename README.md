@@ -1,6 +1,6 @@
 <h1>Nice to meet you, I'm Antonio! <br/><a href="https://www.linkedin.com/in/antonio-r-castillo">IT Professional</a></h1>
 
-<h2>👨‍💻 IT Support Projects:</h2>
+<h2>👨‍💻 IT Projects:</h2>
 
 
   - [Acitve Directory Home Lab](https://github.com/antonio-r-castillo/Active-Directory-Lab)
